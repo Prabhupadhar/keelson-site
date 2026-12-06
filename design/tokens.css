@@ -17,7 +17,7 @@
   /* ---- Brand primitives (theme-independent) ----
      Keel v3 is neutral-first: greys do the work, ONE accent (Keel Blue) marks actions, links, focus and selection.
      Status colours (--ok/--warn/--bad) appear only where they mean status. */
-  --k-blue-600: #1f4fd8;   /* Keel Blue: primary action, links, focus (light) */
+  --k-blue-600: #533afd;   /* Keel Indigo (was #1f4fd8 until 17 Dec): primary action, links, focus (light) */
   --k-blue-700: #1a43b8;   /* hover / pressed (light) */
   --k-blue-50: #eef3fe;    /* selected / tint (light) */
   --k-blue-300: #8aabff;   /* links, focus on dark */
@@ -64,20 +64,20 @@
 
   /* ---- Semantic: LIGHT (default) ---- */
   --bg: #ffffff;
-  --bg-soft: #f5f6f8;      /* the one light grey surface: alt sections, wells, tiles */
+  --bg-soft: #f6f9fc;      /* the one light grey surface: alt sections, wells, tiles */
   --surface: #ffffff;
   --surface-2: #f0f1f4;    /* tracks, hover, segmented controls */
-  --ink: #16181d;          /* 17.8:1 on bg */
+  --ink: #0a2540;          /* Stripe-style navy (17 Dec): 15.5:1 on bg */
   --ink-2: var(--ink);     /* v2 alias: body text is ink */
-  --muted: #50555f;        /* grey 1: secondary text. 7.5:1 on bg, 6.9:1 on bg-soft */
-  --faint: #646973;        /* grey 2: captions, meta. 5.6:1 on bg, 4.9:1 on surface-2 */
-  --line: #e6e7eb;         /* hairline */
+  --muted: #425466;        /* grey 1: secondary text. 7.5:1 on bg, 6.9:1 on bg-soft */
+  --faint: #5b6b80;        /* grey 2: captions, meta. 5.6:1 on bg, 4.9:1 on surface-2 */
+  --line: #e6ebf1;         /* hairline */
   --line-strong: #d2d4da;
-  --accent: #1f4fd8;       /* 6.6:1 on bg; white on it 6.6:1 */
-  --accent-hover: #1a43b8;
-  --accent-text: #1f4fd8;  /* accent as text/link */
-  --accent-tint: #eef3fe;  /* selected states */
-  --accent-tint-ink: #1f4fd8; /* 6.0:1 on tint */
+  --accent: #533afd;       /* indigo, Stripe-style (17 Dec): 6.2:1 on bg; white on it 6.2:1 */
+  --accent-hover: #4434d4;
+  --accent-text: #533afd;  /* accent as text/link */
+  --accent-tint: #efedff;  /* selected states */
+  --accent-tint-ink: #4434d4; /* 6.8:1 on tint */
   --on-accent: #ffffff;
   --link: var(--accent-text);
   --focus: var(--accent-text);
@@ -117,8 +117,8 @@
     --bg: #0f1012; --bg-soft: #16171a; --surface: #1b1c20; --surface-2: #24262b;
     --ink: #f2f3f5; --muted: #a9adb6; --faint: #8e929b;
     --line: #2c2e34; --line-strong: #3a3d44;
-    --accent: #2f5fe6; --accent-hover: #3d6bee; --accent-text: #8aabff;
-    --accent-tint: #1a2340; --accent-tint-ink: #8aabff; --on-accent: #ffffff;
+    --accent: #5b44fb; --accent-hover: #6a55ff; --accent-text: #a9a1ff;
+    --accent-tint: #1d1b3a; --accent-tint-ink: #a9a1ff; --on-accent: #ffffff;
     --nav-bg: rgba(15, 16, 18, .82);
     --ok: #4fd18f; --ok-bg: #0f2c20; --warn: #f8b84e; --warn-bg: #2e2210; --bad: #ff7a70; --bad-bg: #351614;
     --shadow-1: 0 1px 2px rgba(0, 0, 0, .4);
@@ -132,8 +132,8 @@
   --bg: #0f1012; --bg-soft: #16171a; --surface: #1b1c20; --surface-2: #24262b;
   --ink: #f2f3f5; --muted: #a9adb6; --faint: #8e929b;
   --line: #2c2e34; --line-strong: #3a3d44;
-  --accent: #2f5fe6; --accent-hover: #3d6bee; --accent-text: #8aabff;
-  --accent-tint: #1a2340; --accent-tint-ink: #8aabff; --on-accent: #ffffff;
+  --accent: #5b44fb; --accent-hover: #6a55ff; --accent-text: #a9a1ff;
+  --accent-tint: #1d1b3a; --accent-tint-ink: #a9a1ff; --on-accent: #ffffff;
   --nav-bg: rgba(15, 16, 18, .82);
   --ok: #4fd18f; --ok-bg: #0f2c20; --warn: #f8b84e; --warn-bg: #2e2210; --bad: #ff7a70; --bad-bg: #351614;
   --shadow-1: 0 1px 2px rgba(0, 0, 0, .4);

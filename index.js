@@ -392,7 +392,7 @@ gngRun();
   const size = () => { const d = Math.min(2, devicePixelRatio || 1); W = hero.clientWidth; H = hero.clientHeight; cv.width = W * d; cv.height = H * d; cv.style.width = W + "px"; cv.style.height = H + "px"; ctx.setTransform(d, 0, 0, d, 0, 0); draw(performance.now()); };
   const rgb = c => { const m = /^#?([0-9a-f]{6})$/i.exec(c); if (!m) return [128, 128, 128]; const n = parseInt(m[1], 16); return [n >> 16, n >> 8 & 255, n & 255]; };
   function draw(now) {
-    const G = 24, base = rgb(css("--line-strong") || "#c9ced6"), acc = rgb(css("--accent") || "#1f4fd8"), t = (now - t0) / 1000;
+    const G = 24, base = rgb(css("--line-strong") || "#c9ced6"), acc = rgb(css("--accent") || "#533afd"), t = (now - t0) / 1000;
     ptr.x += (ptr.tx - ptr.x) * .12; ptr.y += (ptr.ty - ptr.y) * .12; ctx.clearRect(0, 0, W, H);
     for (let y = G / 2; y < H; y += G) for (let x = G / 2; x < W; x += G) {
       const dx = x - ptr.x, dy = y - ptr.y, d = Math.hypot(dx, dy), k = Math.max(0, 1 - d / 160), wave = still ? 0 : .5 + .5 * Math.sin(x / 140 + y / 190 - t * .8);

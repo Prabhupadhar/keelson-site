@@ -26,7 +26,7 @@
 .st-light .st-btn { background: #0f172a; color: #fff; border-color: #0f172a }
 .st-btn:hover { background: rgba(79,70,229,.45) }
 .st-tabs a:focus-visible, .st-btn:focus-visible { outline: 2px solid #a5b4fc; outline-offset: 2px }
-.st-light .st-tabs a:focus-visible, .st-light .st-btn:focus-visible { outline-color: #1f4fd8 }
+.st-light .st-tabs a:focus-visible, .st-light .st-btn:focus-visible { outline-color: #533afd }
 
 .st-hero p { font-size: 17px; color: #d6dcf5; max-width: 380px }
 .st-fine { margin: 10px 0 0; color: var(--mute); font-size: 12px }

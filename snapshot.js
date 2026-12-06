@@ -25,7 +25,7 @@
   }
 
   const CSS = `
-:root { color-scheme: light; --ink: #1d2939; --mut: #5d6779; --line: #e4e7ec; --soft: #f2f4f7; --acc: #1f4fd8; --ok: #067647; --warn: #9a5b00; --bad: #b42318 }
+:root { color-scheme: light; --ink: #1d2939; --mut: #5d6779; --line: #e4e7ec; --soft: #f2f4f7; --acc: #533afd; --ok: #067647; --warn: #9a5b00; --bad: #b42318 }
 * { box-sizing: border-box } body { margin: 0; background: var(--soft); color: var(--ink); font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 24px 16px 48px } h1 { margin: 0; font-size: 26px; line-height: 1.2 } h2 { margin: 0 0 12px; font-size: 19px }
 .top p { margin: 4px 0 0; color: var(--mut); font-size: 14px }
